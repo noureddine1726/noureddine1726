@@ -47,7 +47,7 @@ COLORS = {
 
 real_rects = []
 for w_idx, week in enumerate(weeks[-53:]):
-    x = 22 + w_idx * 15
+    x = 15 + w_idx * 15
     for day in week["contributionDays"]:
         y = 15 + day["weekday"] * 15
         color = COLORS.get(day["contributionLevel"], "#161b22")
@@ -55,7 +55,7 @@ for w_idx, week in enumerate(weeks[-53:]):
 
 real_layer = "\n".join(real_rects)
 
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 135" width="100%">
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 825 135" width="100%">
   <defs>
     <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
       <rect width="12" height="12" rx="2.5" fill="#161b22"/>
@@ -125,8 +125,8 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 135" width="1
     </style>
   </defs>
 
-  <rect width="840" height="135" rx="12" fill="#0d1117"/>
-  <rect x="22" y="15" width="795" height="105" fill="url(#grid)"/>
+  <rect width="825" height="135" rx="12" fill="#0d1117"/>
+  <rect x="15" y="15" width="795" height="105" fill="url(#grid)"/>
 
   <!-- Layer 1: Real GitHub Contributions -->
   <g class="layer-real">
