@@ -1,37 +1,66 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:38BDF8&height=190&section=header&text=Noureddine%20Khelfaoui&fontSize=36&fontColor=F8FAFC&fontAlignY=38" alt="Noureddine Khelfaoui" />
-  <br />
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+useful+software" alt="Full-Stack Developer · Building useful software" />
-</div>
+  <img src="./assets/hero.svg" alt="Noureddine — Full-Stack Developer, CS Student & Cloud Builder" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Algiers-Algeria-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Algiers, Algeria" />
-  <img src="https://img.shields.io/badge/USTHB-Computer%20Science-0284C7?style=for-the-badge&logo=googlescholar&logoColor=white" alt="USTHB Computer Science" />
-  <img src="https://img.shields.io/badge/Full--Stack-Developer-D97706?style=for-the-badge&logo=github&logoColor=white" alt="Full-Stack Developer" />
-</p>
+  <br/><br/>
 
----
-
-## About me
-
-- 🌱 Third-year computer science student at **USTHB** in Algiers.
-- 🌐 Full-stack developer building end-to-end web applications and useful software.
-- 🛠️ Exploring software engineering and CI/CD pipelines.
-
----
-
-## Tech stack
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,java,c,html,css,nodejs,nestjs,nextjs,react,django,postgres,prisma,sqlite,aws,git,github,githubactions,linux,ubuntu,vscode,pycharm,idea,figma" alt="Technology stack" />
+  <a href="https://noureddine1726.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=FF9900" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/noureddine-khelfaoui-652341324/">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:noureddinekhelfaoui64@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
   </a>
 </div>
 
----
-
-## GitHub stats
+<br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=noureddine1726&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
+  <img src="./assets/chaos.svg" alt="Dev life" width="100%" />
+</div>
+
+<br/>
+
+I'm **Noureddine**, a Computer Science student, full-stack developer, and cloud builder. I design, build, and deploy web platforms, backend architectures, and cloud-ready systems.
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Aegis Logistics</h3>
+      <p>Full-stack emergency logistics and real-time resource tracking platform with interactive OpenStreetMap dispatch.</p>
+      <p><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Leaflet</code></p>
+      <a href="https://github.com/noureddine1726/aegis-logistics-platform">See the code &rarr;</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>London Student Living</h3>
+      <p>Full-stack student accommodation and tenancy management platform with modular APIs and automated test coverage.</p>
+      <p><code>Django</code> <code>Python</code> <code>Docker</code> <code>REST API</code></p>
+      <a href="https://github.com/noureddine1726/london-student-living">See the code &rarr;</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Java 2D Strategy Game</h3>
+      <p>Object-oriented 2D strategy game built from scratch in Java with custom game loops, state management, and map logic.</p>
+      <p><code>Java</code> <code>OOP</code> <code>2D Engine</code></p>
+      <a href="https://github.com/noureddine1726">See the code &rarr;</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <sub>
+    Built with <strong>TypeScript · Next.js · React · NestJS · Python · Django · Java · PostgreSQL · Prisma · Docker · AWS</strong>
+  </sub>
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/graph-name.svg" alt="NOUREDDINE" width="100%" />
 </div>

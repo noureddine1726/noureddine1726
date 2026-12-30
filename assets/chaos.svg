@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="100%">
+  <defs>
+    <style>
+      .code {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .f1 { animation: floatA 5s ease-in-out infinite; }
+      .f2 { animation: floatB 6s ease-in-out infinite; }
+      .f3 { animation: floatA 4.5s ease-in-out infinite -1.5s; }
+      .f4 { animation: floatB 5.5s ease-in-out infinite -2.2s; }
+      @keyframes floatA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(6px); }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="200" rx="14" fill="#0d1117" stroke="#21262d"/>
+
+  <g class="f1">
+    <text x="70" y="52" fill="#94a3b8" class="code" transform="rotate(-4 70 52)">docker compose up --build</text>
+  </g>
+  <g class="f2">
+    <text x="580" y="45" fill="#f87171" class="code" transform="rotate(3 580 45)">500 Internal Server Error</text>
+  </g>
+  <g class="f3">
+    <text x="340" y="88" fill="#fbbf24" class="code" transform="rotate(-2 340 88)">git commit -m "wip"</text>
+  </g>
+  <g class="f4">
+    <text x="665" y="102" fill="#FF9900" class="code" transform="rotate(-3 665 102)">TODO: fix before demo</text>
+  </g>
+  <g class="f2">
+    <text x="95" y="128" fill="#38BDF8" class="code" transform="rotate(2 95 128)">final_v3_REAL.zip</text>
+  </g>
+  <g class="f1">
+    <text x="415" y="138" fill="#cbd5e1" class="code" transform="rotate(-2 415 138)">NullPointerException</text>
+  </g>
+  <g class="f3">
+    <text x="170" y="175" fill="#facc15" class="code" transform="rotate(-3 170 175)">// don't touch this</text>
+  </g>
+  <g class="f4">
+    <text x="560" y="172" fill="#fb7185" class="code" transform="rotate(2 560 172)">merge conflict (14)</text>
+  </g>
+</svg>

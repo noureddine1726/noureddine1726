@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 135" width="100%">
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" rx="2.5" fill="#161b22"/>
+    </pattern>
+
+    <rect id="c" width="12" height="12" rx="2.5"/>
+
+    <g id="L-N">
+      <use href="#c" x="0" y="0"/><use href="#c" x="0" y="15"/><use href="#c" x="0" y="30"/><use href="#c" x="0" y="45"/><use href="#c" x="0" y="60"/><use href="#c" x="0" y="75"/><use href="#c" x="0" y="90"/>
+      <use href="#c" x="15" y="15"/><use href="#c" x="15" y="30"/>
+      <use href="#c" x="30" y="45"/><use href="#c" x="30" y="60"/>
+      <use href="#c" x="45" y="0"/><use href="#c" x="45" y="15"/><use href="#c" x="45" y="30"/><use href="#c" x="45" y="45"/><use href="#c" x="45" y="60"/><use href="#c" x="45" y="75"/><use href="#c" x="45" y="90"/>
+    </g>
+    <g id="L-O">
+      <use href="#c" x="0" y="15"/><use href="#c" x="0" y="30"/><use href="#c" x="0" y="45"/><use href="#c" x="0" y="60"/><use href="#c" x="0" y="75"/>
+      <use href="#c" x="15" y="0"/><use href="#c" x="15" y="90"/>
+      <use href="#c" x="30" y="0"/><use href="#c" x="30" y="90"/>
+      <use href="#c" x="45" y="15"/><use href="#c" x="45" y="30"/><use href="#c" x="45" y="45"/><use href="#c" x="45" y="60"/><use href="#c" x="45" y="75"/>
+    </g>
+    <g id="L-U">
+      <use href="#c" x="0" y="0"/><use href="#c" x="0" y="15"/><use href="#c" x="0" y="30"/><use href="#c" x="0" y="45"/><use href="#c" x="0" y="60"/><use href="#c" x="0" y="75"/>
+      <use href="#c" x="15" y="90"/><use href="#c" x="30" y="90"/>
+      <use href="#c" x="45" y="0"/><use href="#c" x="45" y="15"/><use href="#c" x="45" y="30"/><use href="#c" x="45" y="45"/><use href="#c" x="45" y="60"/><use href="#c" x="45" y="75"/>
+    </g>
+    <g id="L-R">
+      <use href="#c" x="0" y="0"/><use href="#c" x="0" y="15"/><use href="#c" x="0" y="30"/><use href="#c" x="0" y="45"/><use href="#c" x="0" y="60"/><use href="#c" x="0" y="75"/><use href="#c" x="0" y="90"/>
+      <use href="#c" x="15" y="0"/><use href="#c" x="15" y="45"/>
+      <use href="#c" x="30" y="0"/><use href="#c" x="30" y="45"/><use href="#c" x="30" y="60"/>
+      <use href="#c" x="45" y="15"/><use href="#c" x="45" y="30"/><use href="#c" x="45" y="75"/><use href="#c" x="45" y="90"/>
+    </g>
+    <g id="L-E">
+      <use href="#c" x="0" y="0"/><use href="#c" x="0" y="15"/><use href="#c" x="0" y="30"/><use href="#c" x="0" y="45"/><use href="#c" x="0" y="60"/><use href="#c" x="0" y="75"/><use href="#c" x="0" y="90"/>
+      <use href="#c" x="15" y="0"/><use href="#c" x="15" y="45"/><use href="#c" x="15" y="90"/>
+      <use href="#c" x="30" y="0"/><use href="#c" x="30" y="45"/><use href="#c" x="30" y="90"/>
+      <use href="#c" x="45" y="0"/><use href="#c" x="45" y="90"/>
+    </g>
+    <g id="L-D">
+      <use href="#c" x="0" y="0"/><use href="#c" x="0" y="15"/><use href="#c" x="0" y="30"/><use href="#c" x="0" y="45"/><use href="#c" x="0" y="60"/><use href="#c" x="0" y="75"/><use href="#c" x="0" y="90"/>
+      <use href="#c" x="15" y="0"/><use href="#c" x="15" y="90"/>
+      <use href="#c" x="30" y="0"/><use href="#c" x="30" y="90"/>
+      <use href="#c" x="45" y="15"/><use href="#c" x="45" y="30"/><use href="#c" x="45" y="45"/><use href="#c" x="45" y="60"/><use href="#c" x="45" y="75"/>
+    </g>
+    <g id="L-I">
+      <use href="#c" x="0" y="0"/><use href="#c" x="0" y="90"/>
+      <use href="#c" x="15" y="0"/><use href="#c" x="15" y="15"/><use href="#c" x="15" y="30"/><use href="#c" x="15" y="45"/><use href="#c" x="15" y="60"/><use href="#c" x="15" y="75"/><use href="#c" x="15" y="90"/>
+      <use href="#c" x="30" y="0"/><use href="#c" x="30" y="90"/>
+    </g>
+
+    <style>
+      .lit { fill: #FF9900; animation: shimmer 3.6s ease-in-out infinite; }
+      .d1 { animation-delay: 0.2s; }
+      .d2 { animation-delay: 0.4s; }
+      .d3 { animation-delay: 0.6s; }
+      .d4 { animation-delay: 0.8s; }
+      .d5 { animation-delay: 1.0s; }
+      @keyframes shimmer {
+        0%, 100% { fill: #FF9900; }
+        50% { fill: #fbbf24; }
+      }
+    </style>
+  </defs>
+
+  <rect width="840" height="135" rx="12" fill="#0d1117"/>
+  <rect x="0" y="15" width="840" height="105" fill="url(#grid)"/>
+
+  <g transform="translate(0, 15)">
+    <use href="#L-N" x="60"  class="lit"/>
+    <use href="#L-O" x="135" class="lit d1"/>
+    <use href="#L-U" x="210" class="lit d2"/>
+    <use href="#L-R" x="285" class="lit d3"/>
+    <use href="#L-E" x="360" class="lit d4"/>
+    <use href="#L-D" x="435" class="lit d5"/>
+    <use href="#L-D" x="510" class="lit d4"/>
+    <use href="#L-I" x="585" class="lit d3"/>
+    <use href="#L-N" x="645" class="lit d2"/>
+    <use href="#L-E" x="720" class="lit d1"/>
+  </g>
+</svg>
