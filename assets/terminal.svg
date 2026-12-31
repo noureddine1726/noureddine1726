@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%">
+  <defs>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13.5px;
+      }
+      .title {
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 12px;
+        fill: #8b949e;
+        font-weight: 600;
+      }
+      .prompt { fill: #34D399; font-weight: 700; }
+      .cmd { fill: #f8fafc; font-weight: 700; }
+      .key { fill: #38BDF8; }
+      .val { fill: #e2e8f0; }
+      .accent { fill: #FF9900; font-weight: 700; }
+      .muted { fill: #64748b; }
+      .cursor {
+        fill: #FF9900;
+        animation: blink 1s step-end infinite;
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect width="900" height="250" rx="14" fill="#0d1117" stroke="#21262d"/>
+  <path d="M 0 14 Q 0 0 14 0 L 886 0 Q 900 0 900 14 L 900 36 L 0 36 Z" fill="#161b22"/>
+  <line x1="0" y1="36" x2="900" y2="36" stroke="#21262d"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="22" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="450" y="22" text-anchor="middle" class="title">noro17@usthb: ~/profile</text>
+
+  <!-- Terminal Content -->
+  <text x="26" y="68" class="mono"><tspan class="prompt">noro17@cloud</tspan><tspan class="muted">:~$</tspan> <tspan class="cmd">cat profile.json</tspan></text>
+
+  <text x="26" y="96" class="mono"><tspan class="muted">{</tspan></text>
+  <text x="46" y="120" class="mono"><tspan class="key">"role"</tspan><tspan class="muted">: </tspan><tspan class="val">"L3 CS (ISIL) @ USTHB · Full-Stack &amp; Cloud Builder"</tspan><tspan class="muted">,</tspan></text>
+  <text x="46" y="144" class="mono"><tspan class="key">"communities"</tspan><tspan class="muted">: [</tspan><tspan class="accent">"AWS Cloud Club USTHB (Lead)"</tspan><tspan class="muted">, </tspan><tspan class="val">"GDG Algiers"</tspan><tspan class="muted">, </tspan><tspan class="val">"ENSIA AI Dept"</tspan><tspan class="muted">],</tspan></text>
+  <text x="46" y="168" class="mono"><tspan class="key">"building"</tspan><tspan class="muted">: [</tspan><tspan class="val">"Aegis Logistics"</tspan><tspan class="muted">, </tspan><tspan class="val">"London Student Living"</tspan><tspan class="muted">, </tspan><tspan class="val">"Football Merch"</tspan><tspan class="muted">],</tspan></text>
+  <text x="46" y="192" class="mono"><tspan class="key">"status"</tspan><tspan class="muted">: </tspan><tspan class="prompt">"Shipping code, containers &amp; cloud architectures"</tspan></text>
+  <text x="26" y="216" class="mono"><tspan class="muted">}</tspan></text>
+
+  <text x="26" y="238" class="mono"><tspan class="prompt">noro17@cloud</tspan><tspan class="muted">:~$</tspan> <tspan class="cmd">_</tspan></text>
+  <rect x="163" y="226" width="9" height="15" rx="1.5" class="cursor"/>
+</svg>

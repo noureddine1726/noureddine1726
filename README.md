@@ -12,6 +12,13 @@
   <a href="mailto:noureddinekhelfaoui64@gmail.com">
     <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=noureddine1726&style=for-the-badge&color=FF9900&labelColor=0d1117&label=VIEWS" alt="Profile Views" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/terminal.svg" alt="Terminal Profile" width="100%" />
 </div>
 
 <br/>
@@ -22,7 +29,17 @@
 
 <br/>
 
-I'm **Noureddine**, a Computer Science student, full-stack developer, and cloud builder. I design, build, and deploy web platforms, backend architectures, and cloud-ready systems.
+---
+
+### Community & Leadership
+
+<div align="center">
+  <img src="https://img.shields.io/badge/AWS_Cloud_Club_USTHB-Event_%26_Logistics_Lead-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=161b22" alt="AWS Cloud Club USTHB" />
+  <img src="https://img.shields.io/badge/GDG_Algiers-Member-38BDF8?style=for-the-badge&logo=google&logoColor=white&labelColor=161b22" alt="GDG Algiers" />
+  <img src="https://img.shields.io/badge/ENSIA_Tech_Community-AI_Department-34D399?style=for-the-badge&logo=python&logoColor=white&labelColor=161b22" alt="ENSIA AI Department" />
+</div>
+
+<br/>
 
 ---
 
@@ -38,8 +55,8 @@ I'm **Noureddine**, a Computer Science student, full-stack developer, and cloud 
     </td>
     <td width="33%" valign="top">
       <h3>London Student Living</h3>
-      <p>Full-stack student accommodation and tenancy management platform with modular APIs and automated test coverage.</p>
-      <p><code>Django</code> <code>Python</code> <code>Docker</code> <code>REST API</code></p>
+      <p>Full-stack student accommodation and tenancy management platform with modular APIs, React UI, and Docker setup.</p>
+      <p><code>Django</code> <code>React</code> <code>TypeScript</code> <code>Docker</code></p>
       <a href="https://github.com/noureddine1726/london-student-living">See the code &rarr;</a>
     </td>
     <td width="33%" valign="top">
@@ -60,30 +77,38 @@ I'm **Noureddine**, a Computer Science student, full-stack developer, and cloud 
   <tr>
     <td align="center" width="50%">
       <strong>Languages</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=ts,py,java,c" alt="TypeScript, Python, Java, C" />
+      <img src="https://skillicons.dev/icons?i=ts,js,py,java,c,bash" alt="TypeScript, JavaScript, Python, Java, C, Bash" />
     </td>
     <td align="center" width="50%">
       <strong>Frontend</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind" alt="Next.js, React, Vite, Tailwind CSS" />
+      <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind,html,css" alt="Next.js, React, Vite, Tailwind CSS, HTML, CSS" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <strong>Backend & Databases</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=nestjs,nodejs,django,prisma,postgres" alt="NestJS, Node.js, Django, Prisma, PostgreSQL" />
+      <img src="https://skillicons.dev/icons?i=nestjs,nodejs,django,prisma,postgres,mysql" alt="NestJS, Node.js, Django, Prisma, PostgreSQL, MySQL" />
     </td>
     <td align="center" width="50%">
       <strong>Cloud & DevOps</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,linux" alt="AWS, Docker, Git, GitHub Actions, Linux" />
+      <img src="https://skillicons.dev/icons?i=aws,docker,linux,ubuntu,git,githubactions" alt="AWS, Docker, Linux, Ubuntu, Git, GitHub Actions" />
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
       <strong>Design & Tools</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=figma,vscode,idea,pycharm,pnpm" alt="Figma, VS Code, IntelliJ IDEA, PyCharm, pnpm" />
+      <img src="https://skillicons.dev/icons?i=figma,vscode,idea,pycharm,postman,pnpm,github" alt="Figma, VS Code, IntelliJ IDEA, PyCharm, Postman, pnpm, GitHub" />
     </td>
   </tr>
 </table>
+</div>
+
+<br/>
+
+### GitHub Analytics
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=noureddine1726&theme=github-dark-blue&hide_border=true&background=0d1117&ring=FF9900&fire=FF9900&currStreakLabel=38BDF8" alt="GitHub Streak" height="165" />
 </div>
 
 <br/>
