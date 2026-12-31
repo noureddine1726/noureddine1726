@@ -53,11 +53,38 @@ I'm **Noureddine**, a Computer Science student, full-stack developer, and cloud 
 
 <br/>
 
-<p align="center">
-  <sub>
-    Built with <strong>TypeScript · Next.js · React · NestJS · Python · Django · Java · PostgreSQL · Prisma · Docker · AWS</strong>
-  </sub>
-</p>
+### Tech Stack
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Languages</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=ts,py,java,c" alt="TypeScript, Python, Java, C" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Frontend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind" alt="Next.js, React, Vite, Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Backend & Databases</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nestjs,nodejs,django,prisma,postgres" alt="NestJS, Node.js, Django, Prisma, PostgreSQL" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Cloud & DevOps</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,linux" alt="AWS, Docker, Git, GitHub Actions, Linux" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <strong>Design & Tools</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=figma,vscode,idea,pycharm,pnpm" alt="Figma, VS Code, IntelliJ IDEA, PyCharm, pnpm" />
+    </td>
+  </tr>
+</table>
+</div>
 
 <br/>
 
