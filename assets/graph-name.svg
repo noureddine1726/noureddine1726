@@ -67,24 +67,18 @@
     <rect x="60" y="75" width="12" height="12" rx="2.5" fill="#006d32"/>
     <rect x="435" y="60" width="12" height="12" rx="2.5" fill="#0e4429"/>
     <rect x="615" y="75" width="12" height="12" rx="2.5" fill="#006d32"/>
-    <rect x="630" y="30" width="12" height="12" rx="2.5" fill="#006d32"/>
-    <rect x="630" y="75" width="12" height="12" rx="2.5" fill="#006d32"/>
+    <rect x="630" y="30" width="12" height="12" rx="2.5" fill="#26a641"/>
+    <rect x="630" y="75" width="12" height="12" rx="2.5" fill="#26a641"/>
     <rect x="630" y="90" width="12" height="12" rx="2.5" fill="#0e4429"/>
     <rect x="645" y="75" width="12" height="12" rx="2.5" fill="#0e4429"/>
-    <rect x="675" y="105" width="12" height="12" rx="2.5" fill="#0e4429"/>
     <rect x="690" y="90" width="12" height="12" rx="2.5" fill="#39d353"/>
     <rect x="705" y="75" width="12" height="12" rx="2.5" fill="#0e4429"/>
     <rect x="705" y="90" width="12" height="12" rx="2.5" fill="#0e4429"/>
     <rect x="750" y="105" width="12" height="12" rx="2.5" fill="#006d32"/>
     <rect x="765" y="15" width="12" height="12" rx="2.5" fill="#0e4429"/>
     <rect x="780" y="15" width="12" height="12" rx="2.5" fill="#39d353"/>
-    <rect x="780" y="45" width="12" height="12" rx="2.5" fill="#0e4429"/>
-    <rect x="780" y="60" width="12" height="12" rx="2.5" fill="#006d32"/>
-    <rect x="780" y="90" width="12" height="12" rx="2.5" fill="#0e4429"/>
-    <rect x="780" y="105" width="12" height="12" rx="2.5" fill="#0e4429"/>
-    <rect x="795" y="15" width="12" height="12" rx="2.5" fill="#26a641"/>
-    <rect x="795" y="30" width="12" height="12" rx="2.5" fill="#006d32"/>
-    <rect x="795" y="60" width="12" height="12" rx="2.5" fill="#39d353"/>
+    <rect x="795" y="60" width="12" height="12" rx="2.5" fill="#26a641"/>
+    <rect x="795" y="75" width="12" height="12" rx="2.5" fill="#0e4429"/>
   </g>
   <g class="layer-name" transform="translate(0, 15)">
     <use href="#L-N" x="45"/><use href="#L-O" x="120"/><use href="#L-U" x="195"/>
